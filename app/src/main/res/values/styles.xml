@@ -1,0 +1,10 @@
+<resources>
+    <color name="blue">#1F55D6</color>
+    <color name="ground">#EAF0F7</color>
+    <style name="Theme.Unutma" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ground</item>
+    </style>
+    <style name="Theme.Unutma.Alarm">
+        <item name="android:windowBackground">@color/blue</item>
+    </style>
+</resources>
