@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unutma</title><meta name="description" content="Vakti gelince ekranı kaplayan hatırlatmalı notlar.">
+<style>
+@font-face{font-family:B;src:url(bricolage.ttf);font-weight:200 800}
+*{box-sizing:border-box}body{margin:0;font:18px/1.55 B,sans-serif;color:#10233f;background:#eaf0f7}
+main{max-width:1040px;margin:auto;padding:48px 20px;display:grid;gap:48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:center}
+h1{font-size:clamp(52px,12vw,88px);line-height:1;margin:0;color:#1f55d6;letter-spacing:-.03em}
+.lead{font-size:24px;line-height:1.35;margin:18px 0 28px}
+.get{display:inline-block;background:#1f55d6;color:#fff;font-weight:700;font-size:20px;text-decoration:none;padding:18px 30px;border-radius:18px}
+.get:hover{background:#1743ad}.get:focus-visible{outline:3px solid #10233f;outline-offset:3px}
+h2{font-size:22px;margin:36px 0 8px}ol{margin:0;padding-left:22px}li{margin:6px 0}
+.shots{display:flex;gap:16px;justify-content:center}.shots img{width:calc(50% - 8px);max-width:260px;height:auto;border-radius:26px;box-shadow:0 14px 34px #10233f2e}
+</style></head><body><main><div>
+<h1>Unutma</h1>
+<p class="lead">Notunu yaz, saatini seç. Vakti gelince telefon kilitli olsa bile ekranı kaplar.</p>
+<a class="get" href="https://github.com/dijitaldurbun/unutma-web/releases/latest/download/unutma.apk">APK'yı indir</a>
+<h2>Kurulum</h2>
+<ol><li>İnen dosyayı aç, tarayıcı izin isterse bilinmeyen uygulamalara izin ver.</li><li>Uygulamada mavi kutuya dokunup eksik izinleri aç.</li><li>Ayarlardaki "10 saniye sonra uyar" ile dene.</li></ol>
+<p>Yeni sürüm eskisinin üstüne kurulur, notların silinmez. İnternet izni yoktur, notların telefonunda kalır.</p>
+</div><div class="shots"><img src="liste.webp" width="720" height="1560" alt="Günün notlarını saat sırasıyla gösteren ana ekran"><img src="uyari.webp" width="720" height="1560" alt="Ekranı kaplayan mavi hatırlatma uyarısı"></div></main></body></html>
